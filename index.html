@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>玛琳的室内设计知识项目 | Malin's Interior Design Knowledge Project</title>
+  <meta name="description" content="把玛琳多年作为室内设计师的真实经验，沉淀成一套可以被人类学习、被 AI 调用、并能实际改善居住空间的设计知识系统。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="玛琳的室内设计知识项目 | Malin's Interior Design Knowledge Project">
+  <meta property="og:description" content="记录真实空间、客户、预算、材料、审美与落地决策里的判断，沉淀为人类与 AI 都可学习的室内设计知识系统。">
+  <meta property="og:url" content="https://japhethguo.github.io/malin-interior-design-knowledge/">
+  <meta property="og:image" content="https://japhethguo.github.io/malin-interior-design-knowledge/assets/hero-interior.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="玛琳的室内设计知识项目 | Malin's Interior Design Knowledge Project">
+  <meta name="twitter:description" content="A long-term bilingual knowledge archive capturing real interior design judgment for humans and AI.">
+  <meta name="twitter:image" content="https://japhethguo.github.io/malin-interior-design-knowledge/assets/hero-interior.jpg">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231E1C19'/%3E%3Crect x='7' y='7' width='18' height='18' fill='none' stroke='%23F3EFE7' stroke-width='1.5'/%3E%3Cline x1='7' y1='17' x2='18' y2='17' stroke='%23D68A6E' stroke-width='1.5'/%3E%3Cline x1='18' y1='7' x2='18' y2='25' stroke='%23F3EFE7' stroke-width='1.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">跳至正文</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="玛琳的室内设计知识项目" data-i18n-aria="brandAria">
+        <svg class="brand-emblem" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="2.5" y="2.5" width="19" height="19" stroke="currentColor" stroke-width="1.35"/>
+          <line x1="2.5" y1="13" x2="14" y2="13" stroke="#9A4E32" stroke-width="1.35"/>
+          <line x1="14" y1="2.5" x2="14" y2="21.5" stroke="currentColor" stroke-width="1.35"/>
+        </svg>
+        <span class="brand-text" data-i18n="brandShort">玛琳 · 空间设计知识库</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="主导航" data-i18n-aria="navAria">
+          <a class="nav-link" href="#vision" data-i18n="navVision">项目愿景</a>
+          <a class="nav-link" href="#architecture" data-i18n="navArchitecture">知识架构</a>
+          <a class="nav-link" href="#roadmap" data-i18n="navRoadmap">路线图</a>
+          <a class="nav-link" href="#status" data-i18n="navStatus">当前进展</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" id="lang-toggle" role="group" aria-label="Language switch">
+            <button class="lang-btn" id="lang-zh" type="button" data-lang="zh" aria-pressed="true">中</button>
+            <button class="lang-btn" id="lang-en" type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <a class="nav-github" href="https://github.com/japhethguo/malin-interior-design-knowledge" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="square"/>
+            </svg>
+          </a>
+          <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="打开导航菜单" data-i18n-aria="menuOpenAria">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <line x1="2" y1="5" x2="16" y2="5" stroke="currentColor" stroke-width="1.4"/>
+              <line x1="2" y1="9" x2="16" y2="9" stroke="currentColor" stroke-width="1.4"/>
+              <line x1="2" y1="13" x2="16" y2="13" stroke="currentColor" stroke-width="1.4"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer-nav" aria-label="移动端导航" data-i18n-aria="mobileNavAria">
+      <a class="mobile-drawer-link" href="#vision">
+        <span data-i18n="navVision">项目愿景</span>
+        <span class="idx">01</span>
+      </a>
+      <a class="mobile-drawer-link" href="#architecture">
+        <span data-i18n="navArchitecture">知识架构</span>
+        <span class="idx">02</span>
+      </a>
+      <a class="mobile-drawer-link" href="#roadmap">
+        <span data-i18n="navRoadmap">路线图</span>
+        <span class="idx">03</span>
+      </a>
+      <a class="mobile-drawer-link" href="#status">
+        <span data-i18n="navStatus">当前进展</span>
+        <span class="idx">04</span>
+      </a>
+      <a class="mobile-drawer-link" href="https://github.com/japhethguo/malin-interior-design-knowledge" target="_blank" rel="noopener noreferrer">
+        <span data-i18n="mobileGithubLabel">GitHub 仓库</span>
+        <span class="idx">↗</span>
+      </a>
+    </nav>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="heroEyebrow">长期知识档案 · 第 1 阶段筹备中</p>
+          <h1 class="hero-title" data-i18n="heroTitle">玛琳的室内设计知识项目</h1>
+          <p class="hero-lead" data-i18n="heroLead">这是一个用来沉淀、整理、训练和交付室内设计经验的长期项目。我们保存的不是“漂亮话”，而是室内设计师玛琳在多年真实空间、客户、预算、材料、审美与落地决策里积累的可复用判断。</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#vision" id="hero-cta-primary">
+              <span data-i18n="heroCtaPrimary">了解项目理念</span>
+              <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              </svg>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/japhethguo/malin-interior-design-knowledge" target="_blank" rel="noopener noreferrer" id="hero-cta-github">
+              <span data-i18n="heroCtaGithub">浏览 GitHub 仓库</span>
+              <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="square"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-meta-strip">
+            <div class="hero-meta-item">
+              <span class="hero-meta-value" data-i18n="meta1Value">6 个阶段</span>
+              <span class="hero-meta-label" data-i18n="meta1Label">从搭建容器到方法提炼、教学与产品化</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-value" data-i18n="meta2Value">12 个核心主题</span>
+              <span class="hero-meta-label" data-i18n="meta2Label">覆盖需求、户型、预算、材料与施工落地</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-value" data-i18n="meta3Value">人类与 AI 共读</span>
+              <span class="hero-meta-label" data-i18n="meta3Label">同时服务设计师、居住者与 AI 设计助手</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <div class="photo-frame hero-frame">
+            <div class="photo-frame-inner">
+              <img src="./assets/hero-interior.jpg" alt="阳光洒入的现代居住空间，石灰华质感墙面、浅色橡木矮桌与天然亚麻沙发" width="1152" height="864" loading="eager" decoding="async" id="hero-img">
+            </div>
+          </div>
+          <figcaption class="photo-caption">
+            <span class="photo-caption-index">FIG. 01</span>
+            <span data-i18n="heroCaption">关于真实生活、光线、材质与长期居住体验的设计观察（概念视觉图）</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Core Inquiry Band -->
+    <section class="inquiry-band" id="inquiry" aria-labelledby="inquiry-heading">
+      <div class="container">
+        <p class="inquiry-eyebrow" id="inquiry-heading" data-i18n="inquiryEyebrow">核心问题</p>
+        <blockquote class="inquiry-quote" data-i18n="inquiryQuote">“玛琳到底是如何判断一个空间应该怎么被设计、被使用、被实现、被感受的？”</blockquote>
+        <div class="inquiry-grid">
+          <div class="inquiry-item reveal">
+            <span class="inquiry-num">01</span>
+            <p data-i18n="q1">她如何理解客户、家庭、生活方式与真实需求？</p>
+          </div>
+          <div class="inquiry-item reveal">
+            <span class="inquiry-num">02</span>
+            <p data-i18n="q2">她如何看户型、动线、采光、收纳、尺度和功能冲突？</p>
+          </div>
+          <div class="inquiry-item reveal">
+            <span class="inquiry-num">03</span>
+            <p data-i18n="q3">她如何处理预算、材料、施工、审美、耐用性之间的取舍？</p>
+          </div>
+          <div class="inquiry-item reveal">
+            <span class="inquiry-num">04</span>
+            <p data-i18n="q4">她如何形成一个空间的风格、气质和情绪？</p>
+          </div>
+          <div class="inquiry-item reveal">
+            <span class="inquiry-num">05</span>
+            <p data-i18n="q5">她如何判断一个方案“还不够好”或者“已经成立”？</p>
+          </div>
+          <div class="inquiry-item reveal">
+            <span class="inquiry-num">06</span>
+            <p data-i18n="q6">她踩过哪些坑，又形成了哪些可提前规避的原则？</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 01: Vision & Audiences -->
+    <section class="section" id="vision" aria-labelledby="vision-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-index">01 · VISION</span>
+          <div>
+            <h2 class="section-title" id="vision-heading" data-i18n="visionTitle">不止于风格图，保存设计背后的判断</h2>
+            <p class="section-subtitle" data-i18n="visionSubtitle">很多室内设计内容停留在灵感图、材料清单或营销话术里。真正有价值的部分，往往藏在设计师面对真实客户、真实预算、真实空间与真实生活矛盾时形成的取舍之中。</p>
+          </div>
+        </header>
+
+        <div class="vision-split">
+          <figure class="hero-media reveal">
+            <div class="photo-frame studio-frame">
+              <div class="photo-frame-inner">
+                <img src="./assets/studio-materials.jpg" alt="设计师工作台上的洞石样块、橡木饰面、亚麻与陶土色布样、手绘户型草图与黄铜比例尺" width="1248" height="832" loading="lazy" decoding="async" id="studio-img">
+              </div>
+            </div>
+            <figcaption class="photo-caption">
+              <span class="photo-caption-index">FIG. 02</span>
+              <span data-i18n="studioCaption">从户型草图、材质样块到落地取舍的记录过程（概念视觉图）</span>
+            </figcaption>
+          </figure>
+
+          <div class="vision-prose reveal">
+            <h3 data-i18n="visionProseTitle">一个逐渐长出来的“设计心智模型”</h3>
+            <p data-i18n="visionProseP1">项目的第一位作者是玛琳：一位真实做过许多空间、客户、预算、材料、审美与落地决策的室内设计师。这里不只是作品集，也不是课程资料，而是尝试显性化一个成熟设计师“为什么这样看、这样问、这样取舍、这样落地”。</p>
+            <p data-i18n="visionProseP2">每一条沉淀下来的经验，都会被追问两件事：它能不能帮助别人做出更好的设计判断？以及，它能不能被另一个人或另一个 AI 稳定复现？</p>
+
+            <div class="boundaries-grid">
+              <div class="boundary-col focus">
+                <h4 data-i18n="focusTitle">项目关注</h4>
+                <ul class="clean-list">
+                  <li data-i18n="focus1">真实空间与真实生活的关系</li>
+                  <li data-i18n="focus2">室内设计的判断、流程、方法和审美</li>
+                  <li data-i18n="focus3">客户沟通、需求澄清、预算取舍与落地风险</li>
+                  <li data-i18n="focus4">案例复盘、原则提炼、教学转化与 AI 可读表达</li>
+                </ul>
+              </div>
+              <div class="boundary-col avoid">
+                <h4 data-i18n="avoidTitle">暂不优先关注</h4>
+                <ul class="clean-list">
+                  <li data-i18n="avoid1">纯装修流量内容</li>
+                  <li data-i18n="avoid2">只追求视觉效果、不讨论居住逻辑的风格堆砌</li>
+                  <li data-i18n="avoid3">与玛琳经验无关的泛泛设计理论搬运</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="audience-block reveal">
+          <p class="block-kicker" data-i18n="audienceKicker">服务对象 / WHO THIS IS FOR</p>
+          <div class="audience-grid">
+            <article class="audience-item">
+              <span class="audience-index">01</span>
+              <h4 data-i18n="aud1Title">新手与进阶设计师</h4>
+              <p data-i18n="aud1Desc">希望理解真实项目中需求、空间、预算与施工之间复杂权衡，成为更好的室内设计师。</p>
+            </article>
+            <article class="audience-item">
+              <span class="audience-index">02</span>
+              <h4 data-i18n="aud2Title">正在装修的普通人</h4>
+              <p data-i18n="aud2Desc">在装修、布置、选材、软装和日常居住决策中，建立清晰标准，尽量少踩坑。</p>
+            </article>
+            <article class="audience-item">
+              <span class="audience-index">03</span>
+              <h4 data-i18n="aud3Title">AI 助手与知识系统</h4>
+              <p data-i18n="aud3Desc">需要理解室内设计判断逻辑的智能体——学会先追问生活与约束，而不是只吐出空泛建议。</p>
+            </article>
+            <article class="audience-item">
+              <span class="audience-index">04</span>
+              <h4 data-i18n="aud4Title">未来的玛琳自己</h4>
+              <p data-i18n="aud4Desc">持续回看、复盘、升级并清晰表达自己的设计哲学，让经验成为可传承的系统资产。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 02: Knowledge Architecture -->
+    <section class="section section-alt" id="architecture" aria-labelledby="architecture-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-index">02 · ARCHIVE</span>
+          <div>
+            <h2 class="section-title" id="architecture-heading" data-i18n="archTitle">知识库的八层结构</h2>
+            <p class="section-subtitle" data-i18n="archSubtitle">仓库按照“从原始经验到结构化知识、再到教学交付与 AI 调用”的流向组织。点击左侧目录，查看每一层的定位、规范与 GitHub 入口。</p>
+          </div>
+        </header>
+
+        <div class="explorer-layout reveal">
+          <div class="layer-tabs" id="layer-tabs" role="tablist" aria-label="知识库目录切换" data-i18n-aria="layerTabsAria">
+            <button class="layer-tab" role="tab" type="button" id="tab-00" aria-selected="true" aria-controls="layer-panel" data-layer="00">
+              <span class="layer-tab-code">00</span>
+              <span class="layer-tab-name">项目罗盘</span>
+              <span class="layer-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="layer-tab" role="tab" type="button" id="tab-01" aria-selected="false" aria-controls="layer-panel" data-layer="01">
+              <span class="layer-tab-code">01</span>
+              <span class="layer-tab-name">原始素材</span>
+              <span class="layer-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="layer-tab" role="tab" type="button" id="tab-02" aria-selected="false" aria-controls="layer-panel" data-layer="02">
+              <span class="layer-tab-code">02</span>
+              <span class="layer-tab-name">案例库</span>
+              <span class="layer-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="layer-tab" role="tab" type="button" id="tab-03" aria-selected="false" aria-controls="layer-panel" data-layer="03">
+              <span class="layer-tab-code">03</span>
+              <span class="layer-tab-name">方法论</span>
+              <span class="layer-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="layer-tab" role="tab" type="button" id="tab-04" aria-selected="false" aria-controls="layer-panel" data-layer="04">
+              <span class="layer-tab-code">04</span>
+              <span class="layer-tab-name">教学与交付</span>
+              <span class="layer-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="layer-tab" role="tab" type="button" id="tab-05" aria-selected="false" aria-controls="layer-panel" data-layer="05">
+              <span class="layer-tab-code">05</span>
+              <span class="layer-tab-name">AI 传输包</span>
+              <span class="layer-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="layer-tab" role="tab" type="button" id="tab-06" aria-selected="false" aria-controls="layer-panel" data-layer="06">
+              <span class="layer-tab-code">06</span>
+              <span class="layer-tab-name">运营与产品化</span>
+              <span class="layer-tab-arrow" aria-hidden="true">→</span>
+            </button>
+            <button class="layer-tab" role="tab" type="button" id="tab-99" aria-selected="false" aria-controls="layer-panel" data-layer="99">
+              <span class="layer-tab-code">99</span>
+              <span class="layer-tab-name">模板</span>
+              <span class="layer-tab-arrow" aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="layer-panel" id="layer-panel" role="tabpanel" aria-labelledby="tab-00">
+            <div>
+              <div class="layer-panel-top">
+                <span class="layer-folder-path" id="layer-folder">00_项目罗盘/</span>
+                <span class="layer-status-note" id="layer-status">已就绪 · 持续维护</span>
+              </div>
+              <h3 class="layer-panel-title" id="layer-title">项目罗盘</h3>
+              <p class="layer-panel-desc" id="layer-desc">确定项目的长期愿景、边界、服务对象与阶段规划。第 1 阶段的任务拆解、12 期访谈主题排期表及素材流转验收标准均存放于此。</p>
+              <div class="layer-detail-grid">
+                <div>
+                  <p class="layer-detail-label" data-i18n="layerContentsLabel">当前与规划内容</p>
+                  <ul class="clean-list" id="layer-contents">
+                    <li>项目愿景.md</li>
+                    <li>阶段路线图.md</li>
+                    <li>第一阶段任务拆解.md</li>
+                  </ul>
+                </div>
+                <div>
+                  <p class="layer-detail-label" data-i18n="layerPrincipleLabel">核心原则</p>
+                  <p class="layer-principle" id="layer-principle">先对齐问题边界与真实采集规则，再启动内容沉淀，不凭空编造任何案例或结论。</p>
+                </div>
+              </div>
+            </div>
+            <div class="layer-panel-footer">
+              <a class="text-link" id="layer-link" href="https://github.com/japhethguo/malin-interior-design-knowledge/tree/main/00_%E9%A1%B9%E7%9B%AE%E7%BD%97%E7%9B%98" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="layerLinkText">在 GitHub 查看此目录</span>
+                <svg class="arrow-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 12 Methodology Domains -->
+        <div class="domains-section reveal">
+          <div class="domains-heading-row">
+            <h3 data-i18n="domainsTitle">十二个规划方法论主题域</h3>
+            <p data-i18n="domainsSubtitle">对应第 1 阶段 12 期访谈覆盖基准与未来方法论目录</p>
+          </div>
+          <div class="domains-grid" id="domains-grid">
+            <div class="domain-cell"><span class="domain-num">01</span><span class="domain-name">需求理解</span><span class="domain-sub">Client Needs</span></div>
+            <div class="domain-cell"><span class="domain-num">02</span><span class="domain-name">户型诊断</span><span class="domain-sub">Floor Plan Review</span></div>
+            <div class="domain-cell"><span class="domain-num">03</span><span class="domain-name">动线规划</span><span class="domain-sub">Circulation Flow</span></div>
+            <div class="domain-cell"><span class="domain-num">04</span><span class="domain-name">收纳系统</span><span class="domain-sub">Storage Systems</span></div>
+            <div class="domain-cell"><span class="domain-num">05</span><span class="domain-name">灯光设计</span><span class="domain-sub">Lighting Design</span></div>
+            <div class="domain-cell"><span class="domain-num">06</span><span class="domain-name">色彩与材质</span><span class="domain-sub">Color &amp; Materials</span></div>
+            <div class="domain-cell"><span class="domain-num">07</span><span class="domain-name">软装搭配</span><span class="domain-sub">Furnishings</span></div>
+            <div class="domain-cell"><span class="domain-num">08</span><span class="domain-name">预算分配</span><span class="domain-sub">Budget Trade-offs</span></div>
+            <div class="domain-cell"><span class="domain-num">09</span><span class="domain-name">施工落地</span><span class="domain-sub">Build Execution</span></div>
+            <div class="domain-cell"><span class="domain-num">10</span><span class="domain-name">客户沟通</span><span class="domain-sub">Client Alignment</span></div>
+            <div class="domain-cell"><span class="domain-num">11</span><span class="domain-name">设计审美</span><span class="domain-sub">Aesthetic Sense</span></div>
+            <div class="domain-cell"><span class="domain-num">12</span><span class="domain-name">空间评审</span><span class="domain-sub">Design Critique</span></div>
+          </div>
+        </div>
+
+        <!-- AI Design Assistant Stance -->
+        <aside class="ai-stance reveal" aria-labelledby="ai-stance-heading">
+          <div>
+            <p class="ai-stance-tag" data-i18n="aiTag">AI 设计助手 · 初始立场</p>
+            <h3 id="ai-stance-heading" data-i18n="aiTitle">让 AI 学会先问对问题，而不是只会吐出漂亮话</h3>
+            <p class="ai-stance-intro" data-i18n="aiIntro">未来「玛琳设计助手」的目标不是模仿口吻，而是尽量继承真实设计中的判断顺序与谨慎边界。</p>
+          </div>
+          <div class="ai-columns">
+            <div class="ai-col">
+              <h4 data-i18n="aiDoTitle">基本立场</h4>
+              <ul class="clean-list">
+                <li data-i18n="aiDo1">先理解真实生活，再谈风格</li>
+                <li data-i18n="aiDo2">先澄清需求和约束，再给建议</li>
+                <li data-i18n="aiDo3">不用漂亮词掩盖不确定性</li>
+                <li data-i18n="aiDo4">关注预算、施工、维护与长期居住体验</li>
+              </ul>
+            </div>
+            <div class="ai-col">
+              <h4 data-i18n="aiDontTitle">暂时不要做</h4>
+              <ul class="clean-list">
+                <li data-i18n="aiDont1">不凭空假设户型细节</li>
+                <li data-i18n="aiDont2">不把所有问题都归结为风格</li>
+                <li data-i18n="aiDont3">不推荐没有上下文的具体品牌或材料</li>
+                <li data-i18n="aiDont4">不用绝对语气保证效果</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 03: Six-Stage Roadmap -->
+    <section class="section" id="roadmap" aria-labelledby="roadmap-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-index">03 · ROADMAP</span>
+          <div>
+            <h2 class="section-title" id="roadmap-heading" data-i18n="roadmapTitle">六个阶段的长线推进路径</h2>
+            <p class="section-subtitle" data-i18n="roadmapSubtitle">项目刚完成第 0 阶段容器搭建与第 1 阶段筹备。点击任意阶段展开查看目标与预期产出。</p>
+          </div>
+        </header>
+
+        <div class="roadmap-list reveal" id="roadmap-list">
+          <!-- Stage 00 -->
+          <div class="roadmap-item" data-stage="00">
+            <button class="roadmap-trigger" type="button" id="stage-btn-00" aria-expanded="false" aria-controls="stage-panel-00">
+              <span class="roadmap-stage-code">00</span>
+              <span class="roadmap-stage-title" data-i18n="s0Title">建立容器</span>
+              <span class="roadmap-status status-done" data-i18n="s0Status">已完成</span>
+              <svg class="roadmap-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              </svg>
+            </button>
+            <div class="roadmap-panel" id="stage-panel-00" role="region" aria-labelledby="stage-btn-00">
+              <div class="roadmap-panel-inner">
+                <div class="roadmap-panel-content">
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageGoalLabel">阶段目标</p>
+                    <p class="roadmap-goal-text" data-i18n="s0Goal">让项目有清晰稳定的地方承载内容，确立初始愿景与目录分类。</p>
+                  </div>
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageOutputsLabel">核心产出</p>
+                    <ul class="roadmap-outputs-list">
+                      <li data-i18n="s0Out1">项目目录结构</li>
+                      <li data-i18n="s0Out2">四类基础记录模板</li>
+                      <li data-i18n="s0Out3">初始愿景与内容分类</li>
+                      <li data-i18n="s0Out4">AI 设计助手初始设定</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 01 (Current & Expanded by Default) -->
+          <div class="roadmap-item is-active is-current" data-stage="01">
+            <button class="roadmap-trigger" type="button" id="stage-btn-01" aria-expanded="true" aria-controls="stage-panel-01">
+              <span class="roadmap-stage-code">01</span>
+              <span class="roadmap-stage-title" data-i18n="s1Title">采集经验</span>
+              <span class="roadmap-status status-current" data-i18n="s1Status">当前阶段 · 筹备完成</span>
+              <svg class="roadmap-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              </svg>
+            </button>
+            <div class="roadmap-panel" id="stage-panel-01" role="region" aria-labelledby="stage-btn-01">
+              <div class="roadmap-panel-inner">
+                <div class="roadmap-panel-content">
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageGoalLabel">阶段目标</p>
+                    <p class="roadmap-goal-text" data-i18n="s1Goal">尽可能多地把玛琳的真实经验记录下来，先保留原话与判断上下文，不急着写成漂亮结论。</p>
+                    <p class="roadmap-note" data-i18n="s1Note">规划节奏：每周 1 次 60–90 分钟访谈，10–12 期系统覆盖全部 12 个核心主题域；待与玛琳确认访谈节奏与脱敏边界后正式开录。</p>
+                  </div>
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageOutputsLabel">适合收集的内容</p>
+                    <ul class="roadmap-outputs-list">
+                      <li data-i18n="s1Out1">做过的真实项目</li>
+                      <li data-i18n="s1Out2">印象深刻的客户</li>
+                      <li data-i18n="s1Out3">反复遇到的问题</li>
+                      <li data-i18n="s1Out4">曾经踩过的坑</li>
+                      <li data-i18n="s1Out5">看到空间时的直觉判断</li>
+                      <li data-i18n="s1Out6">材料、收纳、灯光与动线观点</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 02 -->
+          <div class="roadmap-item" data-stage="02">
+            <button class="roadmap-trigger" type="button" id="stage-btn-02" aria-expanded="false" aria-controls="stage-panel-02">
+              <span class="roadmap-stage-code">02</span>
+              <span class="roadmap-stage-title" data-i18n="s2Title">提炼方法</span>
+              <span class="roadmap-status" data-i18n="s2Status">规划中</span>
+              <svg class="roadmap-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              </svg>
+            </button>
+            <div class="roadmap-panel" id="stage-panel-02" role="region" aria-labelledby="stage-btn-02">
+              <div class="roadmap-panel-inner">
+                <div class="roadmap-panel-content">
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageGoalLabel">阶段目标</p>
+                    <p class="roadmap-goal-text" data-i18n="s2Goal">把散落的访谈与案例经验，提炼成有适用场景、判断标准、反例与步骤的可复用方法。</p>
+                  </div>
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageOutputsLabel">提炼方向</p>
+                    <ul class="roadmap-outputs-list">
+                      <li data-i18n="s2Out1">设计原则与需求访谈问题</li>
+                      <li data-i18n="s2Out2">空间诊断流程</li>
+                      <li data-i18n="s2Out3">风格判断标准</li>
+                      <li data-i18n="s2Out4">预算取舍框架</li>
+                      <li data-i18n="s2Out5">材料选择清单</li>
+                      <li data-i18n="s2Out6">施工风险提醒</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 03 -->
+          <div class="roadmap-item" data-stage="03">
+            <button class="roadmap-trigger" type="button" id="stage-btn-03" aria-expanded="false" aria-controls="stage-panel-03">
+              <span class="roadmap-stage-code">03</span>
+              <span class="roadmap-stage-title" data-i18n="s3Title">教学转化</span>
+              <span class="roadmap-status" data-i18n="s3Status">规划中</span>
+              <svg class="roadmap-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              </svg>
+            </button>
+            <div class="roadmap-panel" id="stage-panel-03" role="region" aria-labelledby="stage-btn-03">
+              <div class="roadmap-panel-inner">
+                <div class="roadmap-panel-content">
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageGoalLabel">阶段目标</p>
+                    <p class="roadmap-goal-text" data-i18n="s3Goal">把方法从“玛琳知道什么”转化成别人能学、能练、能用起来的内容与工具。</p>
+                  </div>
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageOutputsLabel">可能产出</p>
+                    <ul class="roadmap-outputs-list">
+                      <li data-i18n="s3Out1">入门课程</li>
+                      <li data-i18n="s3Out2">案例拆解文章</li>
+                      <li data-i18n="s3Out3">设计练习题</li>
+                      <li data-i18n="s3Out4">装修避坑手册</li>
+                      <li data-i18n="s3Out5">普通人自助空间诊断表</li>
+                      <li data-i18n="s3Out6">新手设计师训练营</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 04 -->
+          <div class="roadmap-item" data-stage="04">
+            <button class="roadmap-trigger" type="button" id="stage-btn-04" aria-expanded="false" aria-controls="stage-panel-04">
+              <span class="roadmap-stage-code">04</span>
+              <span class="roadmap-stage-title" data-i18n="s4Title">AI 传输</span>
+              <span class="roadmap-status" data-i18n="s4Status">规划中</span>
+              <svg class="roadmap-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              </svg>
+            </button>
+            <div class="roadmap-panel" id="stage-panel-04" role="region" aria-labelledby="stage-btn-04">
+              <div class="roadmap-panel-inner">
+                <div class="roadmap-panel-content">
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageGoalLabel">阶段目标</p>
+                    <p class="roadmap-goal-text" data-i18n="s4Goal">把验证过的知识整理成 AI 可检索、可调用、有明确边界的结构化表达。</p>
+                  </div>
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageOutputsLabel">可能产出</p>
+                    <ul class="roadmap-outputs-list">
+                      <li data-i18n="s4Out1">玛琳设计助手人设</li>
+                      <li data-i18n="s4Out2">设计问诊提示词</li>
+                      <li data-i18n="s4Out3">案例检索库</li>
+                      <li data-i18n="s4Out4">原则卡片</li>
+                      <li data-i18n="s4Out5">空间评审标准</li>
+                      <li data-i18n="s4Out6">方案改进建议生成流程</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stage 05 -->
+          <div class="roadmap-item" data-stage="05">
+            <button class="roadmap-trigger" type="button" id="stage-btn-05" aria-expanded="false" aria-controls="stage-panel-05">
+              <span class="roadmap-stage-code">05</span>
+              <span class="roadmap-stage-title" data-i18n="s5Title">产品化</span>
+              <span class="roadmap-status" data-i18n="s5Status">规划中</span>
+              <svg class="roadmap-chevron" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              </svg>
+            </button>
+            <div class="roadmap-panel" id="stage-panel-05" role="region" aria-labelledby="stage-btn-05">
+              <div class="roadmap-panel-inner">
+                <div class="roadmap-panel-content">
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageGoalLabel">阶段目标</p>
+                    <p class="roadmap-goal-text" data-i18n="s5Goal">让经验找到更稳定的传递方式，形成可持续交付价值的产品形态。</p>
+                  </div>
+                  <div>
+                    <p class="roadmap-goal-label" data-i18n="stageOutputsLabel">可能形态</p>
+                    <ul class="roadmap-outputs-list">
+                      <li data-i18n="s5Out1">公众号或专栏</li>
+                      <li data-i18n="s5Out2">小册或电子书</li>
+                      <li data-i18n="s5Out3">咨询服务与工作坊</li>
+                      <li data-i18n="s5Out4">课程与训练资料库</li>
+                      <li data-i18n="s5Out5">AI 室内设计顾问</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 04: Current Status & Follow -->
+    <section class="section section-alt" id="status" aria-labelledby="status-heading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-index">04 · STATUS</span>
+          <div>
+            <h2 class="section-title" id="status-heading" data-i18n="statusTitle">诚实的状态说明：尚未正式开录</h2>
+            <p class="section-subtitle" data-i18n="statusSubtitle">这个页面是目前项目的公开名片。我们不会用虚构案例或空泛理论填满它——每一篇未来的案例和方法论，都会源自玛琳本人确认过的真实经验。</p>
+          </div>
+        </header>
+
+        <div class="status-grid reveal">
+          <div class="status-summary">
+            <h3 data-i18n="statusSummaryTitle">筹备工作已经就绪，等待第一期访谈启动</h3>
+            <p data-i18n="statusSummaryP1">目前项目已完成第 0 阶段容器建设，并进入第 1 阶段（采集经验）的筹备尾声：12 期访谈排期框架、原始素材归档与隐私脱敏规范、5 类高频场景访谈提纲库以及记录模板都已经准备完毕。</p>
+            <p data-i18n="statusSummaryP2">接下来，在与玛琳确认访谈节奏、记录方式及客户隐私脱敏边界后，就会正式启动真实经验的系统访谈与持续归档。</p>
+
+            <ul class="status-checklist">
+              <li class="status-check-item">
+                <span class="check-state is-ready" data-i18n="chkDone">已就绪</span>
+                <span data-i18n="chk1">项目目录结构、愿景边界、6 阶段路线图与 4 类记录模板</span>
+              </li>
+              <li class="status-check-item">
+                <span class="check-state is-ready" data-i18n="chkDone">已就绪</span>
+                <span data-i18n="chk2">第 1 阶段任务拆解、归档与隐私脱敏检查表、5 类场景访谈提纲库</span>
+              </li>
+              <li class="status-check-item">
+                <span class="check-state is-next" data-i18n="chkNext">待启动</span>
+                <span data-i18n="chk3">与玛琳对齐访谈节奏及脱敏边界，开始 10–12 期系统访谈与日常碎片采集</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="follow-card" aria-label="关注与参与" data-i18n-aria="followCardAria">
+            <p class="follow-card-title" data-i18n="followTitle">关注与参与 / FOLLOW &amp; EXPLORE</p>
+            <div class="action-links">
+              <a class="action-link-row" href="https://github.com/japhethguo/malin-interior-design-knowledge" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <strong data-i18n="act1Title">收藏或关注 GitHub 仓库</strong>
+                  <span data-i18n="act1Desc">在 GitHub 上 Star / Watch，第一时间看到未来的更新与新归档。</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="square"/>
+                </svg>
+              </a>
+              <a class="action-link-row" href="https://github.com/japhethguo/malin-interior-design-knowledge/blob/main/00_%E9%A1%B9%E7%9B%AE%E7%BD%97%E7%9B%98/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5%E4%BB%BB%E5%8A%A1%E6%8B%86%E8%A7%A3.md" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <strong data-i18n="act2Title">阅读第 1 阶段任务拆解</strong>
+                  <span data-i18n="act2Desc">查看 12 期访谈排期、单期四步闭环与素材流转验收标准。</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="square"/>
+                </svg>
+              </a>
+              <a class="action-link-row" href="https://github.com/japhethguo/malin-interior-design-knowledge/issues" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <strong data-i18n="act3Title">在 Issues 留下你的问题或建议</strong>
+                  <span data-i18n="act3Desc">无论你是新手设计师还是正在装修的业主，欢迎提出最想听玛琳聊的话题。</span>
+                </div>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="square"/>
+                </svg>
+              </a>
+            </div>
+            <p class="sincerity-note" data-i18n="sincerityNote">页面中配图仅为氛围示意的概念视觉图，不代表具体真实案例；真实客户与项目信息在未来入库前均会经过脱敏检查。</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-brand" data-i18n="footerBrand">玛琳的室内设计知识项目</p>
+          <p class="footer-tagline" data-i18n="footerTagline">把真实室内设计经验沉淀成可被人类学习、被 AI 调用、并能实际改善居住空间的长期知识系统。</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <p class="footer-col-title" data-i18n="footerNavTitle">页面导航</p>
+            <ul>
+              <li><a href="#vision" data-i18n="navVision">项目愿景</a></li>
+              <li><a href="#architecture" data-i18n="navArchitecture">知识架构</a></li>
+              <li><a href="#roadmap" data-i18n="navRoadmap">路线图</a></li>
+              <li><a href="#status" data-i18n="navStatus">当前进展</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-title" data-i18n="footerDocsTitle">公开文档</p>
+            <ul>
+              <li><a href="https://github.com/japhethguo/malin-interior-design-knowledge/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a></li>
+              <li><a href="https://github.com/japhethguo/malin-interior-design-knowledge/blob/main/00_%E9%A1%B9%E7%9B%AE%E7%BD%97%E7%9B%98/%E9%A1%B9%E7%9B%AE%E6%84%BF%E6%99%AF.md" target="_blank" rel="noopener noreferrer" data-i18n="footerVisionDoc">项目愿景</a></li>
+              <li><a href="https://github.com/japhethguo/malin-interior-design-knowledge/blob/main/00_%E9%A1%B9%E7%9B%AE%E7%BD%97%E7%9B%98/%E9%98%B6%E6%AE%B5%E8%B7%AF%E7%BA%BF%E5%9B%BE.md" target="_blank" rel="noopener noreferrer" data-i18n="footerRoadmapDoc">阶段路线图</a></li>
+              <li><a href="https://github.com/japhethguo/malin-interior-design-knowledge" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footerCopy">© 2026 玛琳的室内设计知识项目 · 开源筹备中</span>
+        <span data-i18n="footerTech">纯静态页面 · 零追踪器 · 零外部字体与受限 CDN 依赖，兼顾中国大陆与海外直接访问</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
